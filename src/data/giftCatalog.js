@@ -17,6 +17,7 @@ export const CURRENCIES = [
   { code: "GBP", label: "British Pound", symbol: "£" },
   { code: "INR", label: "Indian Rupee", symbol: "₹" },
   { code: "JPY", label: "Japanese Yen", symbol: "¥" },
+  { code: "SEK", label: "Swedish Krona", symbol: "kr" },
 ];
 
 /** Multiply USD amount by this to get amount in selected currency (approximate). */
@@ -30,6 +31,7 @@ export const USD_TO = {
   GBP: 0.79,
   INR: 85,
   JPY: 155,
+  SEK: 10.8,
 };
 
 export function usdToCurrency(usd, code) {

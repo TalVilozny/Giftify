@@ -62,6 +62,12 @@ export const SHOP_COUNTRIES = [
     sheinHost: "eu.shein.com",
   },
   {
+    code: "SE",
+    label: "Sweden",
+    amazonHost: "www.amazon.se",
+    sheinHost: "se.shein.com",
+  },
+  {
     code: "BR",
     label: "Brazil",
     amazonHost: "www.amazon.com.br",
